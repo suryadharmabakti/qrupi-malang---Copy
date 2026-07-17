@@ -1,0 +1,1490 @@
+[
+  {
+    "name": "SDN Demo Arjosari 01",
+    "provinsi": "Jawa Timur",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Malang",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "90000008",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Blimbing",
+    "desa_kelurahan": "Arjosari",
+    "jumlah_siswa": 320,
+    "status_program": "Aktif",
+    "nov": 0,
+    "des": 0,
+    "m": [
+      70,
+      60,
+      58.13,
+      65.94,
+      50,
+      10
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Belum ada penggunaan pada bulan awal.",
+        "persentase": 0
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 80,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 3,
+        "catatan_bulanan": "Sekolah mulai mencoba penggunaan, tetapi belum menghasilkan siswa terbiasa.",
+        "persentase": 0
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 310,
+        "jumlah_siswa_terbiasa": 224,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Implementasi berjalan sangat baik dan sebagian besar siswa mulai terbiasa.",
+        "persentase": 70
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 305,
+        "jumlah_siswa_terbiasa": 192,
+        "jumlah_hari_aktif": 18,
+        "catatan_bulanan": "Capaian tetap kuat meskipun sedikit menurun.",
+        "persentase": 60
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 310,
+        "jumlah_siswa_terbiasa": 186,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Penggunaan konsisten dengan capaian tinggi.",
+        "persentase": 58.13
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 315,
+        "jumlah_siswa_terbiasa": 211,
+        "jumlah_hari_aktif": 21,
+        "catatan_bulanan": "Terjadi peningkatan kembali setelah pendampingan.",
+        "persentase": 65.94
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 300,
+        "jumlah_siswa_terbiasa": 160,
+        "jumlah_hari_aktif": 19,
+        "catatan_bulanan": "Capaian masih kuat, namun perlu menjaga konsistensi.",
+        "persentase": 50
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 280,
+        "jumlah_siswa_terbiasa": 32,
+        "jumlah_hari_aktif": 8,
+        "catatan_bulanan": "Aktivitas menurun sehingga capaian siswa terbiasa ikut turun.",
+        "persentase": 10
+      }
+    },
+    "average": 39.25875
+  },
+  {
+    "name": "SDN Demo Jatimulyo 01",
+    "provinsi": "Jawa Timur",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Malang",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "90000016",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Lowokwaru",
+    "desa_kelurahan": "Jatimulyo",
+    "jumlah_siswa": 280,
+    "status_program": "Aktif",
+    "nov": 100,
+    "des": 100,
+    "m": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 280,
+        "jumlah_siswa_terbiasa": 280,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Seluruh siswa yang menjadi sasaran telah mencapai kategori terbiasa.",
+        "persentase": 100
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 280,
+        "jumlah_siswa_terbiasa": 280,
+        "jumlah_hari_aktif": 18,
+        "catatan_bulanan": "Capaian tetap sempurna dan konsisten.",
+        "persentase": 100
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 280,
+        "jumlah_siswa_terbiasa": 280,
+        "jumlah_hari_aktif": 21,
+        "catatan_bulanan": "Sekolah mempertahankan implementasi secara penuh.",
+        "persentase": 100
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 280,
+        "jumlah_siswa_terbiasa": 280,
+        "jumlah_hari_aktif": 19,
+        "catatan_bulanan": "Penggunaan berjalan konsisten tanpa penurunan.",
+        "persentase": 100
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 280,
+        "jumlah_siswa_terbiasa": 280,
+        "jumlah_hari_aktif": 22,
+        "catatan_bulanan": "Sekolah layak menjadi contoh praktik baik.",
+        "persentase": 100
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 280,
+        "jumlah_siswa_terbiasa": 280,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Konsistensi guru dan siswa tetap terjaga.",
+        "persentase": 100
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 280,
+        "jumlah_siswa_terbiasa": 280,
+        "jumlah_hari_aktif": 21,
+        "catatan_bulanan": "Capaian sempurna tetap dipertahankan.",
+        "persentase": 100
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 280,
+        "jumlah_siswa_terbiasa": 280,
+        "jumlah_hari_aktif": 18,
+        "catatan_bulanan": "Implementasi tetap stabil sampai akhir periode.",
+        "persentase": 100
+      }
+    },
+    "average": 100
+  },
+  {
+    "name": "SDN Demo Polehan 01",
+    "provinsi": "Jawa Timur",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Malang",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "90000024",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Blimbing",
+    "desa_kelurahan": "Polehan",
+    "jumlah_siswa": 250,
+    "status_program": "Aktif",
+    "nov": 0,
+    "des": 0,
+    "m": [
+      0,
+      0.8,
+      2,
+      20,
+      16.8,
+      10
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Belum ada aktivitas penggunaan.",
+        "persentase": 0
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 50,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 2,
+        "catatan_bulanan": "Mulai ada pengisian, tetapi belum menghasilkan siswa terbiasa.",
+        "persentase": 0
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 80,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 4,
+        "catatan_bulanan": "Penggunaan bertambah, namun capaian masih 0 persen.",
+        "persentase": 0
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 120,
+        "jumlah_siswa_terbiasa": 2,
+        "jumlah_hari_aktif": 7,
+        "catatan_bulanan": "Mulai muncul siswa yang mencapai kategori terbiasa.",
+        "persentase": 0.8
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 170,
+        "jumlah_siswa_terbiasa": 5,
+        "jumlah_hari_aktif": 10,
+        "catatan_bulanan": "Perkembangan masih rendah tetapi arah penggunaan positif.",
+        "persentase": 2
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 220,
+        "jumlah_siswa_terbiasa": 50,
+        "jumlah_hari_aktif": 18,
+        "catatan_bulanan": "Terjadi peningkatan signifikan setelah pendampingan.",
+        "persentase": 20
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 210,
+        "jumlah_siswa_terbiasa": 42,
+        "jumlah_hari_aktif": 16,
+        "catatan_bulanan": "Capaian masih berkembang meskipun sedikit menurun.",
+        "persentase": 16.8
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 200,
+        "jumlah_siswa_terbiasa": 25,
+        "jumlah_hari_aktif": 12,
+        "catatan_bulanan": "Perlu penguatan agar perkembangan tidak terus menurun.",
+        "persentase": 10
+      }
+    },
+    "average": 6.2
+  },
+  {
+    "name": "SDN Demo Bareng 01",
+    "provinsi": "Jawa Timur",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Malang",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "90000032",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Klojen",
+    "desa_kelurahan": "Bareng",
+    "jumlah_siswa": 300,
+    "status_program": "Aktif",
+    "nov": 0,
+    "des": 0,
+    "m": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 100,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 6,
+        "catatan_bulanan": "Sekolah sudah menggunakan sistem, tetapi belum ada siswa berkategori terbiasa.",
+        "persentase": 0
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 120,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 8,
+        "catatan_bulanan": "Aktivitas bertambah namun capaian masih 0 persen.",
+        "persentase": 0
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 150,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 10,
+        "catatan_bulanan": "Pengisian berjalan, tetapi belum cukup konsisten.",
+        "persentase": 0
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 150,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 11,
+        "catatan_bulanan": "Belum ada siswa yang memenuhi standar terbiasa.",
+        "persentase": 0
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 140,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 9,
+        "catatan_bulanan": "Perlu evaluasi pola pendampingan dan pengisian.",
+        "persentase": 0
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 120,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 8,
+        "catatan_bulanan": "Penggunaan masih berlangsung secara terbatas.",
+        "persentase": 0
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 100,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 6,
+        "catatan_bulanan": "Aktivitas menurun dan belum menghasilkan capaian.",
+        "persentase": 0
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 80,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 5,
+        "catatan_bulanan": "Perlu konfirmasi ulang serta pendampingan intensif.",
+        "persentase": 0
+      }
+    },
+    "average": 0
+  },
+  {
+    "name": "SDN Demo Mulyorejo 01",
+    "provinsi": "Jawa Timur",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Malang",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "90000040",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Sukun",
+    "desa_kelurahan": "Mulyorejo",
+    "jumlah_siswa": 340,
+    "status_program": "Aktif",
+    "nov": 0,
+    "des": 35,
+    "m": [
+      62.94,
+      55,
+      50,
+      45,
+      40.88,
+      22.06
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Belum ada penggunaan pada awal periode.",
+        "persentase": 0
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 260,
+        "jumlah_siswa_terbiasa": 119,
+        "jumlah_hari_aktif": 15,
+        "catatan_bulanan": "Sekolah mulai berjalan dengan capaian awal yang baik.",
+        "persentase": 35
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 330,
+        "jumlah_siswa_terbiasa": 214,
+        "jumlah_hari_aktif": 22,
+        "catatan_bulanan": "Implementasi meningkat signifikan dan masuk kategori kuat.",
+        "persentase": 62.94
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 325,
+        "jumlah_siswa_terbiasa": 187,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Capaian tetap kuat meskipun mulai menurun.",
+        "persentase": 55
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 320,
+        "jumlah_siswa_terbiasa": 170,
+        "jumlah_hari_aktif": 21,
+        "catatan_bulanan": "Penggunaan masih baik dan cukup konsisten.",
+        "persentase": 50
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 315,
+        "jumlah_siswa_terbiasa": 153,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Capaian tetap kuat tetapi membutuhkan penguatan.",
+        "persentase": 45
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 310,
+        "jumlah_siswa_terbiasa": 139,
+        "jumlah_hari_aktif": 19,
+        "catatan_bulanan": "Sekolah masih berada pada kategori kuat.",
+        "persentase": 40.88
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 290,
+        "jumlah_siswa_terbiasa": 75,
+        "jumlah_hari_aktif": 12,
+        "catatan_bulanan": "Aktivitas menurun sehingga capaian ikut turun.",
+        "persentase": 22.06
+      }
+    },
+    "average": 38.86
+  },
+  {
+    "name": "SDN Demo Tlogowaru 01",
+    "provinsi": "Jawa Timur",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Malang",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "90000048",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Kedungkandang",
+    "desa_kelurahan": "Tlogowaru",
+    "jumlah_siswa": 260,
+    "status_program": "Aktif",
+    "nov": 0,
+    "des": 5,
+    "m": [
+      15,
+      46.92,
+      46.92,
+      50,
+      46.15,
+      26.92
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Belum ada aktivitas pada awal periode.",
+        "persentase": 0
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 100,
+        "jumlah_siswa_terbiasa": 13,
+        "jumlah_hari_aktif": 5,
+        "catatan_bulanan": "Sekolah mulai menunjukkan penggunaan awal.",
+        "persentase": 5
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 180,
+        "jumlah_siswa_terbiasa": 39,
+        "jumlah_hari_aktif": 12,
+        "catatan_bulanan": "Pembiasaan mulai terbentuk pada sebagian siswa.",
+        "persentase": 15
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 245,
+        "jumlah_siswa_terbiasa": 122,
+        "jumlah_hari_aktif": 19,
+        "catatan_bulanan": "Terjadi peningkatan kuat setelah pendampingan.",
+        "persentase": 46.92
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 250,
+        "jumlah_siswa_terbiasa": 122,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Capaian tinggi berhasil dipertahankan.",
+        "persentase": 46.92
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 255,
+        "jumlah_siswa_terbiasa": 130,
+        "jumlah_hari_aktif": 21,
+        "catatan_bulanan": "Sekolah mencapai hasil terbaik pada periode ini.",
+        "persentase": 50
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 250,
+        "jumlah_siswa_terbiasa": 120,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Capaian tetap kuat meskipun sedikit menurun.",
+        "persentase": 46.15
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 230,
+        "jumlah_siswa_terbiasa": 70,
+        "jumlah_hari_aktif": 14,
+        "catatan_bulanan": "Sekolah masih berkembang dan perlu menjaga konsistensi.",
+        "persentase": 26.92
+      }
+    },
+    "average": 29.613750000000003
+  },
+  {
+    "name": "SDN Demo Merjosari 01",
+    "provinsi": "Jawa Timur",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Malang",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "90000056",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Lowokwaru",
+    "desa_kelurahan": "Merjosari",
+    "jumlah_siswa": 310,
+    "status_program": "Aktif",
+    "nov": 31.94,
+    "des": 42.9,
+    "m": [
+      53.87,
+      51.94,
+      52.9,
+      52.9,
+      58.06,
+      39.03
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 260,
+        "jumlah_siswa_terbiasa": 99,
+        "jumlah_hari_aktif": 16,
+        "catatan_bulanan": "Sekolah sudah menunjukkan capaian awal yang cukup baik.",
+        "persentase": 31.94
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 290,
+        "jumlah_siswa_terbiasa": 133,
+        "jumlah_hari_aktif": 18,
+        "catatan_bulanan": "Capaian meningkat dan mulai masuk kategori kuat.",
+        "persentase": 42.9
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 305,
+        "jumlah_siswa_terbiasa": 167,
+        "jumlah_hari_aktif": 21,
+        "catatan_bulanan": "Implementasi berjalan kuat dan konsisten.",
+        "persentase": 53.87
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 300,
+        "jumlah_siswa_terbiasa": 161,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Capaian tetap stabil pada kategori kuat.",
+        "persentase": 51.94
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 305,
+        "jumlah_siswa_terbiasa": 164,
+        "jumlah_hari_aktif": 22,
+        "catatan_bulanan": "Terjadi peningkatan kecil dalam pembiasaan.",
+        "persentase": 52.9
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 305,
+        "jumlah_siswa_terbiasa": 164,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Sekolah mempertahankan capaian secara konsisten.",
+        "persentase": 52.9
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 308,
+        "jumlah_siswa_terbiasa": 180,
+        "jumlah_hari_aktif": 21,
+        "catatan_bulanan": "Capaian terbaik terjadi pada bulan Mei.",
+        "persentase": 58.06
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 290,
+        "jumlah_siswa_terbiasa": 121,
+        "jumlah_hari_aktif": 14,
+        "catatan_bulanan": "Capaian menurun tetapi masih berada pada kategori berkembang.",
+        "persentase": 39.03
+      }
+    },
+    "average": 47.942499999999995
+  },
+  {
+    "name": "SDN Demo Bumiayu 01",
+    "provinsi": "Jawa Timur",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Malang",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "90000064",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Kedungkandang",
+    "desa_kelurahan": "Bumiayu",
+    "jumlah_siswa": 230,
+    "status_program": "Persiapan",
+    "nov": 0,
+    "des": 0,
+    "m": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Sekolah masih berada pada tahap persiapan.",
+        "persentase": 0
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Belum ada aktivitas penggunaan.",
+        "persentase": 0
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Data siswa dan akun pengguna masih dipersiapkan.",
+        "persentase": 0
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Belum dilakukan implementasi.",
+        "persentase": 0
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Sekolah belum memulai pengisian.",
+        "persentase": 0
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Masih menunggu kesiapan operator sekolah.",
+        "persentase": 0
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Belum ada aktivitas penggunaan pada bulan ini.",
+        "persentase": 0
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Perlu penjadwalan ulang untuk aktivasi program.",
+        "persentase": 0
+      }
+    },
+    "average": 0
+  },
+  {
+    "name": "SDN Demo Medan Kota 01",
+    "provinsi": "Sumatera Utara",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Medan",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "91000208",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Medan Kota",
+    "desa_kelurahan": "Teladan Barat",
+    "jumlah_siswa": 330,
+    "status_program": "Aktif",
+    "nov": 4.85,
+    "des": 12.12,
+    "m": [
+      27.88,
+      42.12,
+      55.15,
+      60.91,
+      57.88,
+      47.88
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 120,
+        "jumlah_siswa_terbiasa": 16,
+        "jumlah_hari_aktif": 5,
+        "catatan_bulanan": "Sekolah mulai melakukan pengisian pada tahap awal.",
+        "persentase": 4.85
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 180,
+        "jumlah_siswa_terbiasa": 40,
+        "jumlah_hari_aktif": 9,
+        "catatan_bulanan": "Jumlah siswa yang dinilai mulai bertambah.",
+        "persentase": 12.12
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 260,
+        "jumlah_siswa_terbiasa": 92,
+        "jumlah_hari_aktif": 15,
+        "catatan_bulanan": "Pembiasaan mulai terbentuk pada sebagian siswa.",
+        "persentase": 27.88
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 300,
+        "jumlah_siswa_terbiasa": 139,
+        "jumlah_hari_aktif": 18,
+        "catatan_bulanan": "Capaian meningkat setelah pendampingan.",
+        "persentase": 42.12
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 320,
+        "jumlah_siswa_terbiasa": 182,
+        "jumlah_hari_aktif": 21,
+        "catatan_bulanan": "Sekolah masuk kategori capaian kuat.",
+        "persentase": 55.15
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 325,
+        "jumlah_siswa_terbiasa": 201,
+        "jumlah_hari_aktif": 22,
+        "catatan_bulanan": "Capaian terbaik terjadi pada bulan April.",
+        "persentase": 60.91
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 320,
+        "jumlah_siswa_terbiasa": 191,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Capaian tetap kuat meskipun sedikit menurun.",
+        "persentase": 57.88
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 305,
+        "jumlah_siswa_terbiasa": 158,
+        "jumlah_hari_aktif": 17,
+        "catatan_bulanan": "Implementasi masih berjalan baik dan perlu dijaga konsistensinya.",
+        "persentase": 47.88
+      }
+    },
+    "average": 38.59875
+  },
+  {
+    "name": "SDN Demo Medan Johor 01",
+    "provinsi": "Sumatera Utara",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Medan",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "91000216",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Medan Johor",
+    "desa_kelurahan": "Titi Kuning",
+    "jumlah_siswa": 285,
+    "status_program": "Aktif",
+    "nov": 75.09,
+    "des": 82.11,
+    "m": [
+      88.07,
+      89.82,
+      91.93,
+      94.04,
+      95.09,
+      96.14
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 270,
+        "jumlah_siswa_terbiasa": 214,
+        "jumlah_hari_aktif": 18,
+        "catatan_bulanan": "Sekolah menunjukkan capaian awal yang sangat baik.",
+        "persentase": 75.09
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 275,
+        "jumlah_siswa_terbiasa": 234,
+        "jumlah_hari_aktif": 19,
+        "catatan_bulanan": "Penggunaan semakin konsisten.",
+        "persentase": 82.11
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 280,
+        "jumlah_siswa_terbiasa": 251,
+        "jumlah_hari_aktif": 21,
+        "catatan_bulanan": "Sebagian besar siswa sudah mencapai kategori terbiasa.",
+        "persentase": 88.07
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 282,
+        "jumlah_siswa_terbiasa": 256,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Capaian terus meningkat secara stabil.",
+        "persentase": 89.82
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 283,
+        "jumlah_siswa_terbiasa": 262,
+        "jumlah_hari_aktif": 22,
+        "catatan_bulanan": "Sekolah layak menjadi contoh praktik baik.",
+        "persentase": 91.93
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 285,
+        "jumlah_siswa_terbiasa": 268,
+        "jumlah_hari_aktif": 21,
+        "catatan_bulanan": "Konsistensi guru dan siswa tetap terjaga.",
+        "persentase": 94.04
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 285,
+        "jumlah_siswa_terbiasa": 271,
+        "jumlah_hari_aktif": 22,
+        "catatan_bulanan": "Capaian mendekati sempurna.",
+        "persentase": 95.09
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 285,
+        "jumlah_siswa_terbiasa": 274,
+        "jumlah_hari_aktif": 18,
+        "catatan_bulanan": "Sekolah menjadi salah satu capaian terbaik pada akhir periode.",
+        "persentase": 96.14
+      }
+    },
+    "average": 89.03625
+  },
+  {
+    "name": "SDN Demo Medan Tuntungan 01",
+    "provinsi": "Sumatera Utara",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Medan",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "91000224",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Medan Tuntungan",
+    "desa_kelurahan": "Lau Cih",
+    "jumlah_siswa": 245,
+    "status_program": "Aktif",
+    "nov": 0,
+    "des": 0,
+    "m": [
+      4.08,
+      8.16,
+      15.92,
+      24.9,
+      33.06,
+      40.82
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Belum ada aktivitas pada bulan awal.",
+        "persentase": 0
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 60,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 3,
+        "catatan_bulanan": "Sekolah mulai mencoba melakukan pengisian.",
+        "persentase": 0
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 120,
+        "jumlah_siswa_terbiasa": 10,
+        "jumlah_hari_aktif": 7,
+        "catatan_bulanan": "Mulai muncul siswa yang mencapai kategori terbiasa.",
+        "persentase": 4.08
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 160,
+        "jumlah_siswa_terbiasa": 20,
+        "jumlah_hari_aktif": 10,
+        "catatan_bulanan": "Capaian masih rendah tetapi menunjukkan perkembangan.",
+        "persentase": 8.16
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 200,
+        "jumlah_siswa_terbiasa": 39,
+        "jumlah_hari_aktif": 14,
+        "catatan_bulanan": "Pembiasaan mulai terbentuk.",
+        "persentase": 15.92
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 220,
+        "jumlah_siswa_terbiasa": 61,
+        "jumlah_hari_aktif": 17,
+        "catatan_bulanan": "Terjadi peningkatan setelah pendampingan.",
+        "persentase": 24.9
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 230,
+        "jumlah_siswa_terbiasa": 81,
+        "jumlah_hari_aktif": 19,
+        "catatan_bulanan": "Sekolah terus menunjukkan perkembangan positif.",
+        "persentase": 33.06
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 240,
+        "jumlah_siswa_terbiasa": 100,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Sekolah berhasil mencapai kategori kuat pada akhir periode.",
+        "persentase": 40.82
+      }
+    },
+    "average": 15.8675
+  },
+  {
+    "name": "SDN Demo Medan Selayang 01",
+    "provinsi": "Sumatera Utara",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Medan",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "91000232",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Medan Selayang",
+    "desa_kelurahan": "Padang Bulan Selayang I",
+    "jumlah_siswa": 310,
+    "status_program": "Aktif",
+    "nov": 80,
+    "des": 71.94,
+    "m": [
+      65.16,
+      58.06,
+      50,
+      42.9,
+      34.84,
+      21.94
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 300,
+        "jumlah_siswa_terbiasa": 248,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Sekolah memulai program dengan capaian sangat kuat.",
+        "persentase": 80
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 300,
+        "jumlah_siswa_terbiasa": 223,
+        "jumlah_hari_aktif": 19,
+        "catatan_bulanan": "Capaian masih kuat meskipun mulai menurun.",
+        "persentase": 71.94
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 305,
+        "jumlah_siswa_terbiasa": 202,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Aktivitas tetap berjalan tetapi konsistensi mulai berkurang.",
+        "persentase": 65.16
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 305,
+        "jumlah_siswa_terbiasa": 180,
+        "jumlah_hari_aktif": 18,
+        "catatan_bulanan": "Penurunan capaian perlu mulai diperhatikan.",
+        "persentase": 58.06
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 300,
+        "jumlah_siswa_terbiasa": 155,
+        "jumlah_hari_aktif": 17,
+        "catatan_bulanan": "Sekolah masih berada pada kategori kuat.",
+        "persentase": 50
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 295,
+        "jumlah_siswa_terbiasa": 133,
+        "jumlah_hari_aktif": 15,
+        "catatan_bulanan": "Capaian terus menurun sehingga perlu penguatan.",
+        "persentase": 42.9
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 285,
+        "jumlah_siswa_terbiasa": 108,
+        "jumlah_hari_aktif": 13,
+        "catatan_bulanan": "Sekolah masuk kategori mulai terbentuk.",
+        "persentase": 34.84
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 260,
+        "jumlah_siswa_terbiasa": 68,
+        "jumlah_hari_aktif": 10,
+        "catatan_bulanan": "Perlu pendampingan intensif untuk mengembalikan konsistensi.",
+        "persentase": 21.94
+      }
+    },
+    "average": 53.105
+  },
+  {
+    "name": "SDN Demo Medan Timur 01",
+    "provinsi": "Sumatera Utara",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Medan",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "91000240",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Medan Timur",
+    "desa_kelurahan": "Pulo Brayan Bengkel",
+    "jumlah_siswa": 295,
+    "status_program": "Aktif",
+    "nov": 0,
+    "des": 0,
+    "m": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 80,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 4,
+        "catatan_bulanan": "Sekolah sudah mulai menggunakan sistem, tetapi belum ada siswa terbiasa.",
+        "persentase": 0
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 110,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 6,
+        "catatan_bulanan": "Aktivitas meningkat namun capaian masih 0 persen.",
+        "persentase": 0
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 150,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 9,
+        "catatan_bulanan": "Pengisian berjalan tetapi belum memenuhi standar pembiasaan.",
+        "persentase": 0
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 175,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 11,
+        "catatan_bulanan": "Belum ada siswa yang mencapai kategori terbiasa.",
+        "persentase": 0
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 190,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 13,
+        "catatan_bulanan": "Sekolah memerlukan evaluasi pola implementasi.",
+        "persentase": 0
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 200,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 14,
+        "catatan_bulanan": "Penggunaan cukup aktif tetapi hasil pembiasaan belum terbentuk.",
+        "persentase": 0
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 180,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 12,
+        "catatan_bulanan": "Aktivitas mulai menurun.",
+        "persentase": 0
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 160,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 9,
+        "catatan_bulanan": "Perlu pendampingan ulang dan validasi kendala sekolah.",
+        "persentase": 0
+      }
+    },
+    "average": 0
+  },
+  {
+    "name": "SDN Demo Medan Barat 01",
+    "provinsi": "Sumatera Utara",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Medan",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "91000248",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Medan Barat",
+    "desa_kelurahan": "Glugur Kota",
+    "jumlah_siswa": 270,
+    "status_program": "Aktif",
+    "nov": 10,
+    "des": 18.15,
+    "m": [
+      30,
+      38.15,
+      45.93,
+      51.85,
+      57.04,
+      60
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 150,
+        "jumlah_siswa_terbiasa": 27,
+        "jumlah_hari_aktif": 7,
+        "catatan_bulanan": "Sekolah sudah memiliki capaian awal.",
+        "persentase": 10
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 190,
+        "jumlah_siswa_terbiasa": 49,
+        "jumlah_hari_aktif": 10,
+        "catatan_bulanan": "Pembiasaan mulai terbentuk.",
+        "persentase": 18.15
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 230,
+        "jumlah_siswa_terbiasa": 81,
+        "jumlah_hari_aktif": 15,
+        "catatan_bulanan": "Capaian meningkat secara bertahap.",
+        "persentase": 30
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 250,
+        "jumlah_siswa_terbiasa": 103,
+        "jumlah_hari_aktif": 17,
+        "catatan_bulanan": "Sekolah mendekati kategori kuat.",
+        "persentase": 38.15
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 260,
+        "jumlah_siswa_terbiasa": 124,
+        "jumlah_hari_aktif": 19,
+        "catatan_bulanan": "Sekolah berhasil masuk kategori kuat.",
+        "persentase": 45.93
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 265,
+        "jumlah_siswa_terbiasa": 140,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Konsistensi implementasi terus meningkat.",
+        "persentase": 51.85
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 268,
+        "jumlah_siswa_terbiasa": 154,
+        "jumlah_hari_aktif": 21,
+        "catatan_bulanan": "Capaian semakin baik.",
+        "persentase": 57.04
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 270,
+        "jumlah_siswa_terbiasa": 162,
+        "jumlah_hari_aktif": 18,
+        "catatan_bulanan": "Sekolah menunjukkan perkembangan yang stabil sampai akhir periode.",
+        "persentase": 60
+      }
+    },
+    "average": 38.89
+  },
+  {
+    "name": "SDN Demo Medan Helvetia 01",
+    "provinsi": "Sumatera Utara",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Medan",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "91000256",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Medan Helvetia",
+    "desa_kelurahan": "Helvetia Tengah",
+    "jumlah_siswa": 350,
+    "status_program": "Aktif",
+    "nov": 25.14,
+    "des": 30,
+    "m": [
+      28,
+      34.86,
+      32,
+      40,
+      38,
+      36
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 250,
+        "jumlah_siswa_terbiasa": 88,
+        "jumlah_hari_aktif": 13,
+        "catatan_bulanan": "Sekolah memulai dengan capaian kategori berkembang.",
+        "persentase": 25.14
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 280,
+        "jumlah_siswa_terbiasa": 105,
+        "jumlah_hari_aktif": 15,
+        "catatan_bulanan": "Terjadi peningkatan pada bulan Desember.",
+        "persentase": 30
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 290,
+        "jumlah_siswa_terbiasa": 98,
+        "jumlah_hari_aktif": 16,
+        "catatan_bulanan": "Capaian sedikit menurun tetapi masih terbentuk.",
+        "persentase": 28
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 310,
+        "jumlah_siswa_terbiasa": 122,
+        "jumlah_hari_aktif": 18,
+        "catatan_bulanan": "Aktivitas meningkat dan capaian kembali naik.",
+        "persentase": 34.86
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 315,
+        "jumlah_siswa_terbiasa": 112,
+        "jumlah_hari_aktif": 17,
+        "catatan_bulanan": "Capaian mengalami fluktuasi.",
+        "persentase": 32
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 325,
+        "jumlah_siswa_terbiasa": 140,
+        "jumlah_hari_aktif": 20,
+        "catatan_bulanan": "Sekolah berhasil mencapai kategori kuat.",
+        "persentase": 40
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 320,
+        "jumlah_siswa_terbiasa": 133,
+        "jumlah_hari_aktif": 18,
+        "catatan_bulanan": "Capaian sedikit menurun setelah mencapai hasil terbaik.",
+        "persentase": 38
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 310,
+        "jumlah_siswa_terbiasa": 126,
+        "jumlah_hari_aktif": 16,
+        "catatan_bulanan": "Sekolah relatif stabil dan perlu menjaga konsistensi.",
+        "persentase": 36
+      }
+    },
+    "average": 33
+  },
+  {
+    "name": "SDN Demo Medan Denai 01",
+    "provinsi": "Sumatera Utara",
+    "jenis_wilayah": "Kota",
+    "nama_wilayah": "Medan",
+    "nama_program": "Implementasi QRUPI 7 KAIH",
+    "tanggal_mulai_program": "Sat Nov 01 2025 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "tanggal_selesai_program": "Tue Jun 30 2026 07:00:00 GMT+0700 (Western Indonesia Time)",
+    "npsn": "91000264",
+    "jenjang": "SD",
+    "status_sekolah": "Negeri",
+    "kecamatan": "Medan Denai",
+    "desa_kelurahan": "Binjai",
+    "jumlah_siswa": 225,
+    "status_program": "Persiapan",
+    "nov": 0,
+    "des": 0,
+    "m": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "monthlyDetails": {
+      "november": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Sekolah masih berada pada tahap persiapan.",
+        "persentase": 0
+      },
+      "desember": {
+        "tahun_data": 2025,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Belum ada aktivitas penggunaan.",
+        "persentase": 0
+      },
+      "januari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Data siswa dan akun pengguna sedang dipersiapkan.",
+        "persentase": 0
+      },
+      "februari": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Implementasi belum dimulai.",
+        "persentase": 0
+      },
+      "maret": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Sekolah masih menunggu kesiapan operator.",
+        "persentase": 0
+      },
+      "april": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Belum ada pengisian pada bulan ini.",
+        "persentase": 0
+      },
+      "mei": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Aktivasi program belum terlaksana.",
+        "persentase": 0
+      },
+      "juni": {
+        "tahun_data": 2026,
+        "jumlah_siswa_dinilai": 0,
+        "jumlah_siswa_terbiasa": 0,
+        "jumlah_hari_aktif": 0,
+        "catatan_bulanan": "Perlu penjadwalan ulang untuk pelaksanaan implementasi.",
+        "persentase": 0
+      }
+    },
+    "average": 0
+  }
+]
